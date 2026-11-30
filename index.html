@@ -130,11 +130,11 @@ main{overflow-y:auto;align-items:flex-start;scrollbar-width:thin}
 .del:hover{color:var(--text);border-color:rgba(255,255,255,.5)}
 .owner{flex-wrap:wrap;max-width:calc(100vw - 32px)}
 
-/* monitors: card on the left, gif on the right fading into black */
+/* monitors: centered card */
 @media (min-width:900px){
   .gifbg::after{background:rgba(0,0,0,.4)}
-  main{justify-content:flex-start;padding-left:max(7vw,32px)}
-  .card{margin:auto auto auto 0}
+  main{justify-content:center;padding:20px}
+  .card{margin:auto}
   .card{max-width:440px;padding:42px 34px 32px}
   .avatar{width:120px;height:120px;font-size:46px}
   h1{font-size:32px}
